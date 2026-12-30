@@ -1,0 +1,3 @@
+Patient name: Joy
+Days: 5.0
+Total Bill: 27000.0

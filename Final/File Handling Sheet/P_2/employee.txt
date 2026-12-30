@@ -1,0 +1,6 @@
+Employee Name: ALic
+Basic Salary: 50000.0
+Net Salary: 54000.0
+Employee Name: Alic
+Basic Salary: 50000.0
+Net Salary: 54000.0
